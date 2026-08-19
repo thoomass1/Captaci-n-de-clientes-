@@ -1,0 +1,17 @@
+# Entorno
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Datos generados por la pipeline (contienen leads reales, no subir a un repo publico)
+leads/*.csv
+prototipos/*.html
+
+# Mantener las carpetas vacias en el repo
+!leads/.gitkeep
+!prototipos/.gitkeep
+
+# Sistema
+.DS_Store
